@@ -1,0 +1,11 @@
+{"description": "plain words only", "result": "Invalid parameter CriteriaConfiguration: data NumberFields severity_id, status_id are not supported"}
+{"description": "with=equals", "result": "Invalid format in Description"}
+{"description": "with, comma", "result": "Invalid parameter CriteriaConfiguration: data NumberFields severity_id, status_id are not supported"}
+{"description": "with: colon", "result": "Invalid format in Description"}
+{"description": "with.period", "result": "Invalid parameter CriteriaConfiguration: data NumberFields severity_id, status_id are not supported"}
+{"description": "with-hyphen", "result": "Invalid parameter CriteriaConfiguration: data NumberFields severity_id, status_id are not supported"}
+{"description": "with_underscore", "result": "Invalid parameter CriteriaConfiguration: data NumberFields severity_id, status_id are not supported"}
+{"description": "with (parens)", "result": "Invalid format in Description"}
+{"description": "with/slash", "result": "Invalid format in Description"}
+{"description": "acentuación", "result": "Invalid format in Description"}
+{"cleanup": "0 rules deleted, hub disabled"}

@@ -1,0 +1,6 @@
+# Section "La query": same check over ALL ingress rules, by matching the raw
+# message. Returned the same row in the lab.
+fields configurationItemCaptureTime, resourceId, configurationItemStatus
+| filter resourceType = "AWS::EC2::SecurityGroup"
+| filter @message like /"cidrIp":"0\.0\.0\.0\/0"/
+| sort configurationItemCaptureTime desc

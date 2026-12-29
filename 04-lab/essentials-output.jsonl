@@ -1,0 +1,5 @@
+{"t": 1.2, "event": "enable_without_plan", "response": {"HubV2Arn": "arn:aws:securityhub:us-west-1:111122223333:hubv2/2d355c0d-2494-49eb-8de4-c467720e7735"}}
+{"t": 1.4, "event": "describe", "response": {"HubV2Arn": "arn:aws:securityhub:us-west-1:111122223333:hubv2/2d355c0d-2494-49eb-8de4-c467720e7735", "SubscribedAt": "2026-12-29T16:52:24.276Z", "SecurityHubPlan": "SECURITYHUB_ESSENTIALS"}}
+{"t": 1.7, "event": "free_trial", "response": {"AccountFreeTrialStatuses": [{"AccountId": "111122223333", "EvaluatedAt": "2026-12-29 16:52:24.711000+00:00", "FreeTrialStatuses": [{"FeatureType": "SECURITY_HUB_V2", "Status": "ACTIVE", "StartedAt": "2026-12-29 16:52:24.276000+00:00", "ExpiresAt": "2027-01-28 16:52:24.276000+00:00"}]}]}}
+{"t": 2.0, "event": "disable", "response": {}}
+{"t": 2.2, "event": "describe_after_disable", "code": "ResourceNotFoundException", "message": "You are not subscribed to HubV2"}

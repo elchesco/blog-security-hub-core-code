@@ -1,0 +1,18 @@
+{"t": 1.6, "event": "bucket", "name": "config-lab-<account>-<rand>"}
+{"t": 2.4, "event": "recorder", "arn": "arn:aws:config:us-west-2:111122223333:configuration-recorder/lab/fl8un9herei6sqlb"}
+{"t": 2.8, "event": "delivery_source", "response": {"deliverySource": {"name": "config-lab-ci-source", "arn": "arn:aws:logs:us-west-2:111122223333:delivery-source:config-lab-ci-source", "resourceArns": ["arn:aws:config:us-west-2:111122223333:configuration-recorder/lab/fl8un9herei6sqlb"], "service": "config", "logType": "AWS_CONFIG_CONFIGURATION_ITEM_LOGS"}}}
+{"t": 3.0, "event": "delivery_destination", "response": {"deliveryDestination": {"name": "config-lab-ci-destination", "arn": "arn:aws:logs:us-west-2:111122223333:delivery-destination:config-lab-ci-destination", "deliveryDestinationType": "CWL", "deliveryDestinationConfiguration": {"destinationResourceArn": "arn:aws:logs:us-west-2:111122223333:log-group:/aws/vendedlogs/config/configuration-items"}}}}
+{"t": 3.3, "event": "delivery", "response": {"delivery": {"id": "TY1yoi8EXKiYByhf", "arn": "arn:aws:logs:us-west-2:111122223333:delivery:TY1yoi8EXKiYByhf", "deliverySourceName": "config-lab-ci-source", "deliveryDestinationArn": "arn:aws:logs:us-west-2:111122223333:delivery-destination:config-lab-ci-destination", "deliveryDestinationType": "CWL", "recordFields": ["message"], "fieldDelimiter": ""}}}
+{"t": 3.4, "event": "recorder_started"}
+{"t": 64.1, "event": "sg_created", "sg": "sg-0cf5e8dc5a798e0c7"}
+{"t": 94.4, "event": "sg_opened_22_to_world", "sg": "sg-0cf5e8dc5a798e0c7"}
+{"t": 1298.6, "event": "ci_not_delivered_in_20min"}
+{"t": 1301.8, "event": "cleanup", "step": "sg"}
+{"t": 1332.2, "event": "cleanup", "step": "stop_recorder"}
+{"t": 1332.7, "event": "cleanup", "step": "delivery"}
+{"t": 1332.9, "event": "cleanup", "step": "delivery_source"}
+{"t": 1333.0, "event": "cleanup", "step": "delivery_destination"}
+{"t": 1333.2, "event": "cleanup", "step": "log_group"}
+{"t": 1333.3, "event": "cleanup", "step": "delivery_channel"}
+{"t": 1333.5, "event": "cleanup", "step": "recorder"}
+{"t": 1334.8, "event": "cleanup", "step": "bucket"}

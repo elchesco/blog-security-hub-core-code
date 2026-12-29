@@ -1,0 +1,15 @@
+{"field": "vendor_attributes.severity", "result": "OK"}
+{"field": "vendor_attributes.severity_id", "result": "OK"}
+{"field": "confidence_score", "result": "OK"}
+{"field": "vulnerabilities.cve.cvss.base_score", "result": "OK"}
+{"field": "resources.tags", "result": "OK"}
+{"field": "metadata.product.name", "result": "OK"}
+{"field": "finding_info.types", "result": "OK"}
+{"field": "compliance.status", "result": "OK"}
+{"field": "cloud.account.uid", "result": "OK"}
+{"field": "resources.type", "result": "OK"}
+{"field": "vulnerabilities.is_exploit_available", "result": "OK"}
+{"field": "finding_info.first_seen_time_dt", "result": "OK"}
+{"action": "severity_id action", "result": "OK"}
+{"action": "status_id action", "result": "OK"}
+{"cleanup": "14 rules deleted, hub disabled"}

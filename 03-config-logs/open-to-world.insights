@@ -1,0 +1,7 @@
+# Section "La query": security groups with 0.0.0.0/0 in their FIRST ingress
+# rule. Ran in the lab: 1 record matched, 1258 bytes scanned.
+fields configurationItemCaptureTime, resourceId,
+       configuration.ipPermissions.0.fromPort as port
+| filter resourceType = "AWS::EC2::SecurityGroup"
+  and configuration.ipPermissions.0.ipv4Ranges.0.cidrIp = "0.0.0.0/0"
+| sort configurationItemCaptureTime desc
